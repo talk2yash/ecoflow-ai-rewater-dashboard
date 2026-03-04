@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * PageHeader – Consistent page title with description and optional actions.
  */
 import { motion } from 'framer-motion';

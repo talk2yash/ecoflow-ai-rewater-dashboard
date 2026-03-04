@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * LiveLineChart – Real-time streaming line/area chart using Recharts.
  * Supports multi-series data with cyber-water color scheme.
  */

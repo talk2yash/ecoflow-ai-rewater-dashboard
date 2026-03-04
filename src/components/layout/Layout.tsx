@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Layout – Root shell with Sidebar + TopBar + main content area.
  * Manages sidebar open/collapsed state responsively.
  */

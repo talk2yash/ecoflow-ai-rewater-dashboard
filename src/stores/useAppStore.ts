@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Zustand global state store.
  * Manages: sensor data stream, KPIs, settings, stages, demo mode.
  */

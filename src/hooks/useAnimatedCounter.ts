@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Animated counter hook using requestAnimationFrame.
  */
 import { useEffect, useRef, useState } from 'react';

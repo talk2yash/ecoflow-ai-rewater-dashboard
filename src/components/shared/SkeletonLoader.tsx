@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * SkeletonLoader – Shimmer loading placeholder.
  */
 import { cn } from '@/lib/utils';

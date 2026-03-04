@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * WebSocket hook – simulates real-time data streaming in demo mode.
  * In production, replace the interval with actual socket.io-client connection.
  */

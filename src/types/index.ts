@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * TypeScript type definitions for the entire application.
  *
  * Covers: sensor data, treatment stages, KPIs, predictions, optimizer,

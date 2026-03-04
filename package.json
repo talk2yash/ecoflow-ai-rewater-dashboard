@@ -1,8 +1,8 @@
 {
-  "name": "ecoflow-ai-rewater-dashboard",
+  "name": "jal-mitra",
   "private": true,
   "version": "1.0.0",
-  "description": "ECOFLOW AI – ReWater Smart Process Dashboard: Real-time wastewater treatment simulation & monitoring",
+  "description": "Jal Mitra – Smart Water Monitoring Dashboard: Real-time wastewater treatment simulation & monitoring",
   "type": "module",
   "scripts": {
     "dev": "vite",

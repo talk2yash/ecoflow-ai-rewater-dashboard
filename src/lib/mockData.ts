@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Mock data generators for demo mode.
  * Provides realistic wastewater treatment readings, KPIs, blockchain entries,
  * leaderboard items, and badge definitions.
@@ -237,7 +237,7 @@ export function generateImpactMetrics(): ImpactMetrics {
 /* ───────── Leaderboard ───────── */
 export function generateLeaderboard(): LeaderboardEntry[] {
   return [
-    { rank: 1, plantName: 'ECOFLOW ReWater Delhi', city: 'New Delhi', recoveryRate: 96.2, score: 980 },
+    { rank: 1, plantName: 'Jal Mitra Delhi', city: 'New Delhi', recoveryRate: 96.2, score: 980 },
     { rank: 2, plantName: 'AquaPure Mumbai', city: 'Mumbai', recoveryRate: 94.8, score: 955 },
     { rank: 3, plantName: 'HydroClean Bangalore', city: 'Bangalore', recoveryRate: 93.5, score: 940 },
     { rank: 4, plantName: 'WaterWise Chennai', city: 'Chennai', recoveryRate: 91.2, score: 912 },

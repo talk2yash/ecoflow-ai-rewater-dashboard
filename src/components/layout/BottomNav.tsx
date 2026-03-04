@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * BottomNav – Persistent mobile bottom navigation bar (visible on < lg screens).
  * Shows 5 key tabs with active state highlighting.
  */

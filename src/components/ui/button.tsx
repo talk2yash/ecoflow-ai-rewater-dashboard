@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * shadcn/ui Button component with cyber-water variants.
  */
 import * as React from 'react';

@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * KPICard – Hero KPI card with animated counter, icon, and neon glow.
  * Triggers confetti on milestone values.
  */

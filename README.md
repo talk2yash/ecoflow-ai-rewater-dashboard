@@ -1,4 +1,4 @@
-# 🌊 ECOFLOW AI – ReWater Smart Process Dashboard
+# 🌊 ECOFLOW AI – Smart Water Monitoring Dashboard
 
 > **A futuristic, real-time wastewater treatment simulation & monitoring dashboard**
 > Inspired by the 2025 SIH 1st-place winner EduBotX ReWater for Neilsoft PS 25259

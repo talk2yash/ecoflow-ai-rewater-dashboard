@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * Jal Mitra – Smart Water Monitoring Dashboard
  * Sidebar – Main navigation sidebar with cyber-water styling.
  * Responsive: collapses to icon-only on mobile, full on desktop.
  * 8 route tabs + branding header + live status indicator.
@@ -84,9 +84,9 @@ export function Sidebar({ isOpen, onClose, collapsed, onToggleCollapse }: Sideba
             {!collapsed && (
               <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
                 <h2 className="text-sm font-bold text-gray-900 leading-tight">
-                  ECOFLOW <span className="text-emerald-600">AI</span>
+                  Jal <span className="text-emerald-600">Mitra</span>
                 </h2>
-                <p className="text-[10px] text-gray-400">ReWater Dashboard</p>
+                <p className="text-[10px] text-gray-400">Smart Water Dashboard</p>
               </motion.div>
             )}
           </div>

@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * GlowCard – Glassmorphism card with optional neon border glow.
  * Used across all dashboard pages for a consistent cyber-water look.
  */

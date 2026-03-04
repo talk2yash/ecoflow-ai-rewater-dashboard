@@ -2,7 +2,7 @@ import type { Config } from 'tailwindcss';
 import tailwindcssAnimate from 'tailwindcss-animate';
 
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Tailwind CSS configuration with custom cyber-water theme.
  * Deep ocean blues, emerald greens, neon cyan accents, glassmorphism.
  */

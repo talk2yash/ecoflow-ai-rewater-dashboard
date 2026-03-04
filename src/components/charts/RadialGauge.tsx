@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * RadialGauge – Radial progress gauge using Recharts RadialBarChart.
  * Used in Digital Twin and Monitoring for flow rate / stage progress.
  */

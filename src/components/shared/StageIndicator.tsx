@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * StageIndicator – Treatment stage progress indicator with animated bar.
  */
 import { motion } from 'framer-motion';

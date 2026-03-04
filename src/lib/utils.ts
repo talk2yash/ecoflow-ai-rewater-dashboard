@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Utility functions: className merger (shadcn-compatible) + helpers.
  */
 import { type ClassValue, clsx } from 'clsx';

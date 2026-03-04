@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * MoleculePopup – Simple 3D molecule visualization using Three.js.
  * Shows when hovering over contaminant parameters (COD, TSS, pH molecules).
  */

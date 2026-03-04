@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Vite configuration with path aliases and optimizations.
  */
 import { defineConfig } from 'vite';

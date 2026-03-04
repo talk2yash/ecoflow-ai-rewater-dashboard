@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * BarChartComponent – Horizontal/vertical bar chart for comparisons.
  */
 import {

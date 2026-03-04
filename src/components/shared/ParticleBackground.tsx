@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * ParticleBackground – Water ripple particle effect using tsparticles.
  * Creates the immersive cyber-water atmosphere across the entire app.
  */

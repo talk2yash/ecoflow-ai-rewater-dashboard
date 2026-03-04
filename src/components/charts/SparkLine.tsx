@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * SparkLine – Tiny inline sparkline for trend indicators.
  */
 import { LineChart, Line, ResponsiveContainer } from 'recharts';

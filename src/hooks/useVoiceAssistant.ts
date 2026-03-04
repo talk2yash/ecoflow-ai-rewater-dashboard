@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * AI Voice Assistant hook – uses Web Speech API to read insights aloud.
  */
 import { useCallback, useState } from 'react';

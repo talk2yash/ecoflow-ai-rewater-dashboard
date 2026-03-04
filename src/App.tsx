@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * App.tsx – Root component with React Router v6 routing,
  * lazy-loaded pages, WebSocket data streaming, and particle background.
  *

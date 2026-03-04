@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * Jal Mitra – Smart Water Monitoring Dashboard
  * TopBar – Top navigation bar with search, voice assistant, notifications, role badge.
  */
 import { useState } from 'react';
@@ -74,8 +74,8 @@ export function TopBar({ onMenuClick }: TopBarProps) {
             </motion.div>
           ) : (
             <h1 className="hidden sm:block text-sm font-semibold text-gray-600">
-              ECOFLOW <span className="text-emerald-600 font-bold">AI</span>
-              <span className="text-gray-400 font-normal ml-2">| ReWater Dashboard</span>
+              Jal <span className="text-emerald-600 font-bold">Mitra</span>
+              <span className="text-gray-400 font-normal ml-2">| Smart Water Dashboard</span>
             </h1>
           )}
         </div>

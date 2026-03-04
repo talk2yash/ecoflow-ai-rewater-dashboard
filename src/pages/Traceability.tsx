@@ -1,5 +1,5 @@
 /**
- * ECOFLOW AI – ReWater Smart Process Dashboard
+ * ECOFLOW AI – Smart Water Monitoring Dashboard
  * Page 6: Blockchain Traceability Ledger (/traceability)
  *
  * Features:
@@ -248,7 +248,7 @@ export default function Traceability() {
                   {/* QR Code */}
                   <div ref={qrRef} className="flex flex-col items-center p-4 bg-gray-50 rounded-xl border border-gray-100">
                     <QRCodeSVG
-                      value={`ECOFLOW-CERT:${selectedEntry.certificateId}|${selectedEntry.blockHash}|${selectedEntry.qualityGrade}`}
+                      value={`JALMITRA-CERT:${selectedEntry.certificateId}|${selectedEntry.blockHash}|${selectedEntry.qualityGrade}`}
                       size={160}
                       level="H"
                       fgColor="#1e293b"
